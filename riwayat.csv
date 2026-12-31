@@ -1,0 +1,4 @@
+waktu,mode,waktu_s,berhasil,jumlah_url,worker
+2026-12-29T09:41:19,Serial,85.831,0,20,1
+2026-12-29T09:41:19,ThreadPoolExecutor,17.192,0,20,5
+2026-12-29T09:41:19,asyncio + aiohttp,17.111,0,20,5

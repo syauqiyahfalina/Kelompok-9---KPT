@@ -1,0 +1,11 @@
+services:
+  demo:
+    build: .
+    command: python -u server_demo.py
+    environment: {HOST: 0.0.0.0}
+  web:
+    build: .
+    command: streamlit run app.py --server.address=0.0.0.0
+    environment: {DEMO_URL: "http://demo:8000"}
+    ports: ["8501:8501"]
+    depends_on: [demo]
